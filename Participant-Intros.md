@@ -53,3 +53,5 @@ I'm the Associate Director with [Data Carpentry](http://www.datacarpentry.org/).
 
 **Leah Wasser**, [@lwasser](https://github.com/lwasser)
 I am the director of the Earth Analytics Education Initiative at [Earth Lab, CU Boulder](http://www.colorado.edu/earthlab). Here, I am building a program in Earth Analytics which teaches skills that facilitate the integration of heterogeneous data using computationally intensive approaches. Previously, I was at NEON and built the Data Skills program, which hosted workshops and a suite of online tutorials related to R, remote sensing and spatial data. I have been actively involved with Data Carpentry - building lessons and teaching workshops. I have been using components of the existing reproducible science curriculum in many of my workshops and presentations. I think it's terrific and I look forward to being a part of this new development effort! Our lab is very focused on teaching open science skills and will definitely use / teach materials developed through this event. Excited to meet everyone! 
+
+**Brian Avery**, [@nerdcommander](https://github.com/nerdcommander)
