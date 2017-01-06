@@ -13,3 +13,7 @@ In my day job I am Director of Informatics at Duke's [Center for Genomic and Com
 **[Kellie Ottoboni](http://www.stat.berkeley.edu/~kellieotto/)**, [@kellieotto](http://github.com/kellieotto)
 
 I'm a PhD student in the Statistics Department at Berkeley and a Fellow at [BIDS](https://bids.berkeley.edu).  My thesis work is about pseudorandom number generators, random sampling, and permutation testing.  More broadly, I'm interested in how these statistical issues relate to reproducible science and teaching Statistics with attention to algorithms, good coding practices, and clear communication through figures and narrative.  I use Jupyter to report the results of simulations in my research, and have worked on several open source Python packages for Statistics.
+
+** [Rayna Harris](http://raynamharris.github.io/)**, [@raynamharris](https://github.com/raynamharris)
+
+I'm a PhD student in the Cell & Molecular Biology program at the University of Texas. My thesis research is in the realm of behavioral genomics. In particular, I'm investigating the molecular and physiological changes that happen in the brain of a mouse as it learns and forms memories. I am an an active member of the Software Carpentry and Data Carpentry communities. I'm most excited about my new(ish) role as a Data Carpentry instructor trainer, I'm looking forward to empowering our instructors and community with a new curricula for reproducible research. I'm a novice python user.
