@@ -1,0 +1,3 @@
+Clara Sorensen, @clarasorensen
+
+I'm an undergraduate double majoring in Biology and Computer Science at Wellesley College. As a student researcher in the Data, Analytics, and Visualization lab, I've been helping to develop software applications on multi-touch displays that abstractly teach data science skills. For fun, I use Jupyter notebooks to analyze both personal (ex: browser history) and public (ex: CDC diabetes rates) datasets. With my background in Python and some of the open source data analysis libraries, I'm looking forward to contributing as best I can with coding knowledge. I also look forward to learning all about reproducible science.
