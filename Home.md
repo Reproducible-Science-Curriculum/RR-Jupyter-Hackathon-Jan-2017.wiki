@@ -1,7 +1,7 @@
 # Reproducible Research using Jupyter Notebooks: Curriculum Development Hackathon
 
 - **Goal:** Develop the content of  a two-day Data Carpentry workshop teaching how to conduct research reproducibly using the Jupyter notebook
-- **Location:** Berkeley Institute for Data Science (BIDS), Berkeley, CA
+- **Location:** Berkeley Institute for Data Science (BIDS), Berkeley, CA. 190 Doe Library
 - **Dates and times:** January 9 - 11, 2017; 9 am - 5 pm each day
 - **[Agenda](Agenda)**
 - **[Participants](Participants)**
