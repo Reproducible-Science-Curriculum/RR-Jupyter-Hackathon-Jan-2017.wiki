@@ -2,7 +2,7 @@
 
 1. Name 
 2. Github account
-3. Brief introduction. Include relevant interests, projects (if any), Jupyter/Python expertise (if any) & Reproducible experience teaching Reproducible Research practices (if any).
+3. Brief introduction. Include relevant interests, projects (if any), Jupyter/Python expertise (if any) & experience teaching Reproducible Research practices (if any).
 
 ## Participants
 
@@ -46,3 +46,7 @@ I'm a Postdoc at Berkeley in the Molecular and Cellular Biology department. I re
 **[Nima Hejazi](http://nimahejazi.org)**, [@nhejazi](https://github.com/nhejazi)
 
 I am a PhD student in the [Division of Biostatistics](http://www.stat.berkeley.edu/biostat) here at UC Berkeley. My research combines causal inference, machine learning, and nonparametric statistics, focusing on the development of robust methods for addressing inference problems from precision medicine, computational biology, and clinical trials. My engagement in reproducible research includes promoting open source software, designing reproducible workflows for data analysis, and the development of statistical software (mostly R, but some Python). I often use the Jupyter software stack and related tools (e.g., [R notebooks](http://rmarkdown.rstudio.com/r_notebooks.html)) for communicating scientific findings. I am excited to participate in the development of a curriculum for better promoting these tools within the scientific community.
+
+**Erin Becker**, [@ErinBecker](https://github.com/ErinBecker)  
+
+I'm the Associate Director with [Data Carpentry](http://www.datacarpentry.org/). We develop and teach workshops to give researchers the fundamental data skills they need to conduct their research. My work focuses on supporting the Data Carpentry volunteer instructor community. I have a background in education research, specifically in curriculum development, assessment design, and effective methods for training instructors in evidence-based teaching practices. I have used Jupyter notebooks in my own research, but have not interacted with them in several years. I'm excited to be joining the hackathon and helping offer perspective on best practices for curriculum development and assessment. 
