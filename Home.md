@@ -6,4 +6,6 @@
 - **[Agenda](Agenda)**
 - **[Participants](Participants)**
 
+We have a (public) room on Gitter for chatting about ideas and everything else for the event: [![Gitter chat](https://badges.gitter.im/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016.png)](https://gitter.im/RRHack-Jupyter/Lobby)
+
 This wiki is a space for documenting information about and from the event, its participants and outcomes as it is unfolding. Please see the full [Call for Participation](https://github.com/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016/blob/master/Call-for-participation.md) for more details on synopsis, motivation, and goals for the event.
