@@ -56,6 +56,7 @@ I am the director of the Earth Analytics Education Initiative at [Earth Lab, CU 
 
 **Brian Avery**, [@nerdcommander](https://github.com/nerdcommander)
 
+I've been teaching genetics, neuroscience, development, and cell biology full time for 15 years at Westminster College in Salt Lake City, UT. I'm a more recent convert from "old school" science to data science but have been messing around with computers and programming since the '80s. I've been learning R and Rmarkdown for about a year and have recently launched headlong into Python and Jupyter. I often teach quantitative skills in my science classes and research methods classes, and this coming semester I'm co-teaching scientific computing in Python using Jupyter notebooks and am looking forward to using the materials developed during the hackathon. (a side note, this is my first hackathon and I'm pretty excited about it!)
 
 **Tony Hirst**, [@psychemedia](https://github.com/psychemedia)
 
