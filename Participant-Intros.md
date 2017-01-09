@@ -68,8 +68,4 @@ I am a PhD candidate at The University of British Columbia in the Genome Science
 
 **[Daniel Soto](http://danielrsoto.com)**, [@dsoto](http://github.com/dsoto)
 
-I'm an Assistant Professor of Environmental Studies and Planning at Sonoma State University.
-My teaching focuses on energy and the environment and my research on the barriers to energy access in underdeveloped areas.  
-In my teaching and mentoring I use the Jupyter Notebook to empower students to create and share the results of their computations and estimations in a way that can be replicated.
-I've started developing [notes](https://github.com/dsoto/computing-tutorial) that treat the Jupyter Notebook as a natural extension of the calculator for undergraduates with no programming experience for work that is quantitative but not computationally intensive.
-I'm looking forward to brainstorming about the core concepts, competencies, and tools to get folks using computation more reproducibly.
+I'm an Assistant Professor of Environmental Studies and Planning at Sonoma State University.  My teaching focuses on energy and the environment and my research on the barriers to energy access in underdeveloped areas.  In my teaching and mentoring I use the Jupyter Notebook to empower students to create and share the results of their computations and estimations in a way that can be replicated.  I've started developing [notes](https://github.com/dsoto/computing-tutorial) that treat the Jupyter Notebook as a natural extension of the calculator for undergraduates with no programming experience for work that is quantitative but not computationally intensive.  I'm looking forward to brainstorming about the core concepts, competencies, and tools to get folks using computation more reproducibly.
