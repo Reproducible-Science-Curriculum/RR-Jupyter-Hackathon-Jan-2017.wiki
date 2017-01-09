@@ -3,6 +3,7 @@ This is the list of hackathon participants as an overview. Folks are introducing
 * Brian Avery: Westminster College, Salt Lake City
 * Erin Becker: Data Carpentry
 * Olga Botvinnik: UC San Diego
+* Chris Hamm: University of California, Davis
 * Rayna Harris: The University of Texas at Austin
 * Bridget Hass: NEON Program
 * Nima Hejazi: UC Berkeley, Division of Biostatistics
