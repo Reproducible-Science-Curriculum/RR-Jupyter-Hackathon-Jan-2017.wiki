@@ -1,6 +1,6 @@
 Personas are meant to exemplify prospective types of learners to whom the curriculum would be targeted.
 
-The following are lifted from what [@tracykteal] posted in [#14], so they are easier found for reference, and more amenable to editing and being added to.
+The following is lifted from what [@tracykteal] posted in [#14], so the persona descriptions are easier found for reference, and more amenable to editing and being added to.
 
 ## Audience for this workshop
 
