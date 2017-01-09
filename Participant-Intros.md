@@ -65,3 +65,11 @@ I'm a Senior Lecturer from the UK's Open University, most recently working as pa
 **Analise Hofmann**, [@ahofmann4](https://github.com/ahofmann4)
 
 I am a PhD candidate at The University of British Columbia in the Genome Science & Technology Program. I have a background in biochemistry, cell biology, and a little programming. I dabble in automating my analysis with R and Matlab, and I have started learning a little Python. I have a passion for teaching, and have been learning teaching pedagogy in the Certificate in Advanced Teaching and Learning program at UBC. Furthermore, I have some teaching experience in a variety of levels mainly of biological topics, but I would love to move into the realm between biology and programming. I look forward to learning more about reproducible data analysis, and participating in my first hackathon.  
+
+**[Daniel Soto](http://danielrsoto.com)**, [@dsoto](http://github.com/dsoto)
+
+I'm an Assistant Professor of Environmental Studies and Planning at Sonoma State University.
+My teaching focuses on energy and the environment and my research on the barriers to energy access in underdeveloped areas.  
+In my teaching and mentoring I use the Jupyter Notebook to empower students to create and share the results of their computations and estimations in a way that can be replicated.
+I've started developing [notes](https://github.com/dsoto/computing-tutorial) that treat the Jupyter Notebook as a natural extension of the calculator for undergraduates with no programming experience for work that is quantitative but not computationally intensive.
+I'm looking forward to brainstorming about the core concepts, competencies, and tools to get folks using computation more reproducibly.
