@@ -4,8 +4,7 @@ _This is still in the stage of forming and thus preliminary and subject to chang
 
 Time          |                 | Activity
 --------------|-----------------|-------
-8.30am        |                 | _Breakfast_
-9.00am        |                 | Welcome, Goals, Intros
+9.00am        |                 | Breakfast & Welcome, Goals, Intros
 9:30am        | Opening Keynote | Fernando Perez, TBD
 10:30am       |                 | **Coffee Break**
 11:00am       |                 | Subgroup formation
@@ -19,8 +18,7 @@ Time          |                 | Activity
 
 Time          |                 | Activity
 --------------|-----------------|-------
-8.30am        |                 | _Breakfast_
-9.00am        |                 | Bootcamps as needed
+9.00am        |                 | _Breakfast_
 9:30am        |                 | Curriculum development
 10:30am       |                 | **Coffee Break**
 11:00am       |                 | Curriculum development
@@ -34,8 +32,7 @@ Time          |                 | Activity
 
 Time          |                 | Activity
 --------------|-----------------|-------
-8.30am        |                 | _Breakfast_
-9.00am        |                 | Bootcamps as needed
+9.00am        |                 | _Breakfast_
 9:30am        |                 | Curriculum development
 10:30am       |                 | **Coffee Break**
 11:00am       |                 | Curriculum development
