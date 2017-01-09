@@ -5,6 +5,7 @@
 - **Dates and times:** January 9 - 11, 2017; 9 am - 5 pm each day
 - **[Agenda](Agenda)**
 - **[Participants](Participants)**
+- Hashtag: [#rrhack](https://twitter.com/search?q=%23rrhack)
 
 We have a (public) room on Gitter for chatting about ideas and everything else for the event: [![Gitter chat](https://badges.gitter.im/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016.png)](https://gitter.im/RRHack-Jupyter/Lobby)
 
