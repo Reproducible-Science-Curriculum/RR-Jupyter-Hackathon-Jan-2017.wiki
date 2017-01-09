@@ -16,7 +16,7 @@ This is the list of hackathon participants as an overview. Folks are introducing
 * Kellie Ottoboni: UC Berkeley
 * Clara Sorensen: Wellesley College
 * Daniel Soto: Sonoma State University
-* R. Burke Squires: NIAID
+* R. Burke Squires: NIAID / NIH (Contractor with Medical Sciences and Computing (MSC))
 * Tracy Teal: Data Carpentry
 * Daniela Ushizima: Berkeley Institute of Data Science
 * Leah Wasser: University of Colorado - Boulder, Earth Lab
