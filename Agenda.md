@@ -30,7 +30,7 @@ Time          |                 | Activity
 4:00pm        | Curriculum development | Participants in subgroups
 4:45pm        |                 | Wrap-up for Day 2, planning for Day 3
 
-# Day 3 -- Wednesday January 11th, 2017
+# Day 3 -- Wednesday January 11th, 2017   
 
 Time          |                 | Activity
 --------------|-----------------|-------
