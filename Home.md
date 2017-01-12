@@ -5,10 +5,18 @@
 - **Dates and times:** January 9 - 11, 2017; 9 am - 5 pm each day
 - **[Agenda](Agenda)**
 - **[Participants](Participants)**
+
+Please see the original [Call for Participation] for more details on synopsis, motivation, and goals for the event.
+
+## Community
+
+- Public room on Gitter: [![Gitter chat](https://badges.gitter.im/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016.png)](https://gitter.im/RRHack-Jupyter/Lobby)
 - Hashtag: [#rrhack](https://twitter.com/search?q=%23rrhack)
+- Hackathon etherpad: <http://etherpad.software-carpentry.org/RR-Jupyter-Hackathon-Jan-2016>
 
-We have a (public) room on Gitter for chatting about ideas and everything else for the event: [![Gitter chat](https://badges.gitter.im/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016.png)](https://gitter.im/RRHack-Jupyter/Lobby)
+## Products
 
-Hackathon etherpad: [http://etherpad.software-carpentry.org/RR-Jupyter-Hackathon-Jan-2016](http://etherpad.software-carpentry.org/RR-Jupyter-Hackathon-Jan-2016)
+- [Curriculum overview] with overall goals and links to constituent lesson goals and repositories.
 
-This wiki is a space for documenting information about and from the event, its participants and outcomes as it is unfolding. Please see the full [Call for Participation](https://github.com/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016/blob/master/Call-for-participation.md) for more details on synopsis, motivation, and goals for the event.
+[Call for Participation]: https://github.com/Reproducible-Science-Curriculum/RR-Jupyter-Hackathon-Jan-2016/blob/master/Call-for-participation.md
+[Curriculum overview]: https://reproducible-science-curriculum.github.io/rr-jupyter-workshop/
