@@ -18,7 +18,6 @@ This is the list of hackathon participants as an overview. Folks are introducing
 * Daniel Soto: Sonoma State University
 * R. Burke Squires: NIAID / NIH (Contractor with Medical Sciences and Computing (MSC))
 * Tracy Teal: Data Carpentry
-* Daniela Ushizima: Berkeley Institute of Data Science
 * Leah Wasser: University of Colorado - Boulder, Earth Lab
 * Jamie Whitacre: Project Jupyter, UC Berkeley Institute for Data Science
 * Elizabeth Wickes: University of Illinois at Urbana-Champaign
